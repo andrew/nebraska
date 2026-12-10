@@ -1,0 +1,1291 @@
+host,login,classification,steward,model
+foss.heptapod.net,openpyxl,community,"",qwen3.8:27b
+git.lysator.liu.se,nettle,community,"",qwen3.8:27b
+github.com,10gen,corp,"MongoDB, Inc.",qwen3.8:27b
+github.com,10xgenomics,corp,10x Genomics,qwen3.8:27b
+github.com,a11yance,community,"",qwen3.8:27b
+github.com,aasm,community,"",qwen3.8:27b
+github.com,abseil,corp,Google,qwen3.8:27b
+github.com,absinthe-graphql,community,"",qwen3.8:27b
+github.com,acceleratehs,community,"",qwen3.8:27b
+github.com,acid-state,community,"",qwen3.8:27b
+github.com,acornjs,community,"",qwen3.8:27b
+github.com,activeadmin,community,"",qwen3.8:27b
+github.com,activerecord-hackery,community,"",qwen3.8:27b
+github.com,activestate,corp,ActiveState Software,qwen3.8:27b
+github.com,actix,community,"",qwen3.8:27b
+github.com,actyx,corp,Actyx AG,qwen3.8:27b
+github.com,adobe,corp,"Adobe, Inc.",qwen3.8:27b
+github.com,afnetworking,community,"",qwen3.8:27b
+github.com,aio-libs,community,"",qwen3.8:27b
+github.com,aio-libs-abandoned,unknown,"",qwen3.8:27b
+github.com,airbnb,corp,Airbnb,qwen3.8:27b
+github.com,airbrake,corp,Airbrake,qwen3.8:27b
+github.com,ajv-validator,community,"",qwen3.8:27b
+github.com,alacritty,community,"",qwen3.8:27b
+github.com,alamofire,community,"",qwen3.8:27b
+github.com,albert-io,unknown,"",qwen3.8:27b
+github.com,algolia,corp,Algolia,qwen3.8:27b
+github.com,alibaba,corp,Alibaba,qwen3.8:27b
+github.com,aliyun,corp,Alibaba Cloud,qwen3.8:27b
+github.com,alphagov,institution,Government Digital Service,qwen3.8:27b
+github.com,amphp,community,"",qwen3.8:27b
+github.com,ampproject,foundation,Linux Foundation,qwen3.8:27b
+github.com,anacondarecipes,corp,"Anaconda, Inc.",qwen3.8:27b
+github.com,angular,corp,Google,qwen3.8:27b
+github.com,annotated-types,community,"",qwen3.8:27b
+github.com,antlr,community,"",qwen3.8:27b
+github.com,apache,foundation,Apache Software Foundation,qwen3.8:27b
+github.com,api-platform,community,"",qwen3.8:27b
+github.com,apollographql,corp,Apollo GraphQL,qwen3.8:27b
+github.com,app-vnext,community,"",qwen3.8:27b
+github.com,appcues,corp,Appcues,qwen3.8:27b
+github.com,appium,community,"",qwen3.8:27b
+github.com,apple,corp,Apple Inc.,qwen3.8:27b
+github.com,archiverjs,community,"",qwen3.8:27b
+github.com,ardaku,small_company,Ardaku Systems,qwen3.8:27b
+github.com,arquillian,corp,Red Hat,qwen3.8:27b
+github.com,arrow-py,community,"",qwen3.8:27b
+github.com,asciidoctor,community,"",qwen3.8:27b
+github.com,aspnet,corp,Microsoft,qwen3.8:27b
+github.com,assert-rs,community,"",qwen3.8:27b
+github.com,assertj,community,"",qwen3.8:27b
+github.com,astral-sh,corp,OpenAI,qwen3.8:27b
+github.com,astropy,foundation,NumFOCUS,qwen3.8:27b
+github.com,async-rs,community,"",qwen3.8:27b
+github.com,attaswift,community,"",qwen3.8:27b
+github.com,attr-encrypted,community,"",qwen3.8:27b
+github.com,auth0,corp,Auth0,qwen3.8:27b
+github.com,autofac,community,"",qwen3.8:27b
+github.com,automapper,community,"",qwen3.8:27b
+github.com,awaitility,community,"",qwen3.8:27b
+github.com,awesome-print,community,"",qwen3.8:27b
+github.com,aws,corp,Amazon Web Services,qwen3.8:27b
+github.com,awslabs,corp,Amazon Web Services,qwen3.8:27b
+github.com,axios,community,"",qwen3.8:27b
+github.com,azure,corp,Microsoft,qwen3.8:27b
+github.com,azuread,corp,Microsoft,qwen3.8:27b
+github.com,babdev,community,"",qwen3.8:27b
+github.com,babel,community,"",qwen3.8:27b
+github.com,bacon,community,"",qwen3.8:27b
+github.com,baomidou,community,"",qwen3.8:27b
+github.com,base-repos,community,"",qwen3.8:27b
+github.com,basecamp,corp,37signals,qwen3.8:27b
+github.com,bazil,community,"",qwen3.8:27b
+github.com,bbn-q,corp,Raytheon BBN Technologies,qwen3.8:27b
+github.com,bcgit,corp,Legion of the Bouncy Castle Inc,qwen3.8:27b
+github.com,bcrypt-ruby,community,"",qwen3.8:27b
+github.com,beam-community,community,"",qwen3.8:27b
+github.com,beam-telemetry,community,"",qwen3.8:27b
+github.com,behat,community,"",qwen3.8:27b
+github.com,bettererrors,community,"",qwen3.8:27b
+github.com,bevry,community,"",qwen3.8:27b
+github.com,beyondcode,small_company,Beyond Code,qwen3.8:27b
+github.com,biegunka,community,"",qwen3.8:27b
+github.com,bincode-org,community,"",qwen3.8:27b
+github.com,biojulia,community,"",qwen3.8:27b
+github.com,biopython,foundation,NumFOCUS,qwen3.8:27b
+github.com,bitflags,community,"",qwen3.8:27b
+github.com,bitly,corp,Bitly,qwen3.8:27b
+github.com,bits-and-blooms,community,"",qwen3.8:27b
+github.com,blake3-team,community,"",qwen3.8:27b
+github.com,blaze-builder,community,"",qwen3.8:27b
+github.com,blosc,community,"",qwen3.8:27b
+github.com,bokeh,community,"",qwen3.8:27b
+github.com,boltdb,community,"",qwen3.8:27b
+github.com,boostorg,community,"",qwen3.8:27b
+github.com,boto,corp,Amazon Web Services,qwen3.8:27b
+github.com,bovigo,community,"",qwen3.8:27b
+github.com,bowser-js,community,"",qwen3.8:27b
+github.com,braintree,corp,Braintree,qwen3.8:27b
+github.com,breathe-doc,community,"",qwen3.8:27b
+github.com,brick,community,"",qwen3.8:27b
+github.com,brightcove,corp,Brightcove,qwen3.8:27b
+github.com,brightspace,corp,D2L Corporation,qwen3.8:27b
+github.com,brix,community,"",qwen3.8:27b
+github.com,browserify,community,"",qwen3.8:27b
+github.com,browserslist,community,"",qwen3.8:27b
+github.com,bshuster-repo,community,"",qwen3.8:27b
+github.com,bufbuild,corp,Buf,qwen3.8:27b
+github.com,bugsnag,corp,Bugsnag,qwen3.8:27b
+github.com,bumptech,corp,Bump Technologies,qwen3.8:27b
+github.com,bytecodealliance,foundation,Bytecode Alliance,qwen3.8:27b
+github.com,bytesize-rs,community,"",qwen3.8:27b
+github.com,cacjs,community,"",qwen3.8:27b
+github.com,cakephp,community,"",qwen3.8:27b
+github.com,camino-rs,community,"",qwen3.8:27b
+github.com,capistrano,community,"",qwen3.8:27b
+github.com,carbonphp,community,"",qwen3.8:27b
+github.com,carrierwaveuploader,community,"",qwen3.8:27b
+github.com,castleproject,community,"",qwen3.8:27b
+github.com,celluloid,community,"",qwen3.8:27b
+github.com,census-instrumentation,foundation,CNCF,qwen3.8:27b
+github.com,certifi,community,"",qwen3.8:27b
+github.com,cfug,community,"",qwen3.8:27b
+github.com,cfware,small_company,"CFWare, LLC",qwen3.8:27b
+github.com,cglib,community,"",qwen3.8:27b
+github.com,chaijs,community,"",qwen3.8:27b
+github.com,chalk,community,"",qwen3.8:27b
+github.com,chardet,community,"",qwen3.8:27b
+github.com,charmerstraining,community,"",qwen3.8:27b
+github.com,checkpoint-restore,community,"",qwen3.8:27b
+github.com,cheeriojs,community,"",qwen3.8:27b
+github.com,chef,corp,Progress,qwen3.8:27b
+github.com,chrisdone-archive,community,"",qwen3.8:27b
+github.com,chromedevtools,corp,Google,qwen3.8:27b
+github.com,chronotope,community,"",qwen3.8:27b
+github.com,cilium,corp,Isovalent,qwen3.8:27b
+github.com,circonus-labs,corp,Circonus,qwen3.8:27b
+github.com,cisco,corp,Cisco Systems,qwen3.8:27b
+github.com,clap-rs,community,"",qwen3.8:27b
+github.com,classpreloader,community,"",qwen3.8:27b
+github.com,clean-css,community,"",qwen3.8:27b
+github.com,cli-table,community,"",qwen3.8:27b
+github.com,click-contrib,community,"",qwen3.8:27b
+github.com,clojure,corp,Nubank,manual
+github.com,cloudpipe,community,"",qwen3.8:27b
+github.com,cncf,foundation,Linux Foundation,qwen3.8:27b
+github.com,cobenian,community,"",qwen3.8:27b
+github.com,cockroachdb,corp,Cockroach Labs,qwen3.8:27b
+github.com,cocoapods,community,"",qwen3.8:27b
+github.com,cocur,small_company,Cocur,qwen3.8:27b
+github.com,codecentric,corp,codecentric AG,qwen3.8:27b
+github.com,codeception,community,"",qwen3.8:27b
+github.com,codeclimate-community,unknown,"",qwen3.8:27b
+github.com,codedge-llc,small_company,Codedge,qwen3.8:27b
+github.com,codehaus-plexus,foundation,Apache Software Foundation,qwen3.8:27b
+github.com,collectiveidea,small_company,Collective Idea,qwen3.8:27b
+github.com,colored-rs,community,"",qwen3.8:27b
+github.com,colorjs,community,"",qwen3.8:27b
+github.com,commander-rb,community,"",qwen3.8:27b
+github.com,commercialhaskell,community,"",qwen3.8:27b
+github.com,compass,community,"",qwen3.8:27b
+github.com,component,community,"",qwen3.8:27b
+github.com,componentdriven,corp,Storybook,qwen3.8:27b
+github.com,composefs,unknown,"",qwen3.8:27b
+github.com,composer,community,"",qwen3.8:27b
+github.com,conda,corp,"Anaconda, Inc.",qwen3.8:27b
+github.com,conda-forge,community,"",qwen3.8:27b
+github.com,confluentinc,corp,Confluent Inc.,qwen3.8:27b
+github.com,console-rs,community,"",qwen3.8:27b
+github.com,consolidation,community,"",qwen3.8:27b
+github.com,contain-rs,community,"",qwen3.8:27b
+github.com,container-interop,community,"",qwen3.8:27b
+github.com,containerd,foundation,CNCF,qwen3.8:27b
+github.com,containernetworking,foundation,CNCF,qwen3.8:27b
+github.com,contourpy,community,"",qwen3.8:27b
+github.com,conventional-changelog,community,"",qwen3.8:27b
+github.com,cookpad,corp,Cookpad,qwen3.8:27b
+github.com,coreos,corp,Red Hat,qwen3.8:27b
+github.com,corsis,unknown,"",qwen3.8:27b
+github.com,cosmiconfig,community,"",qwen3.8:27b
+github.com,cotag,unknown,"",qwen3.8:27b
+github.com,countries,community,"",qwen3.8:27b
+github.com,courtbouillon,community,"",qwen3.8:27b
+github.com,coveooss,corp,Coveo,qwen3.8:27b
+github.com,coveragepy,community,"",qwen3.8:27b
+github.com,coverlet-coverage,community,"",qwen3.8:27b
+github.com,crate-py,community,"",qwen3.8:27b
+github.com,criterion-rs,community,"",qwen3.8:27b
+github.com,crossbeam-rs,community,"",qwen3.8:27b
+github.com,crossterm-rs,community,"",qwen3.8:27b
+github.com,cryptocorrosion,community,"",qwen3.8:27b
+github.com,css,community,"",qwen3.8:27b
+github.com,css-modules,community,"",qwen3.8:27b
+github.com,cssnano,community,"",qwen3.8:27b
+github.com,csstools,community,"",qwen3.8:27b
+github.com,csstree,community,"",qwen3.8:27b
+github.com,cucumber,community,"",qwen3.8:27b
+github.com,curl,community,"",qwen3.8:27b
+github.com,cvdlab,institution,RomaTre University,qwen3.8:27b
+github.com,cypress-io,corp,Cypress.io,qwen3.8:27b
+github.com,cython,community,"",qwen3.8:27b
+github.com,d3,community,"",qwen3.8:27b
+github.com,dalek-cryptography,community,"",qwen3.8:27b
+github.com,danger,community,"",qwen3.8:27b
+github.com,dapperlib,community,"",qwen3.8:27b
+github.com,dart-lang,corp,Google,qwen3.8:27b
+github.com,dashbitco,small_company,Dashbit,qwen3.8:27b
+github.com,dask,community,"",qwen3.8:27b
+github.com,data-dog,corp,DataDog,qwen3.8:27b
+github.com,databasecleaner,community,"",qwen3.8:27b
+github.com,databricks,corp,Databricks,qwen3.8:27b
+github.com,datadog,corp,"Datadog, Inc.",qwen3.8:27b
+github.com,date-fns,community,"",qwen3.8:27b
+github.com,dateutil,community,"",qwen3.8:27b
+github.com,dbunit,community,"",qwen3.8:27b
+github.com,debug-js,community,"",qwen3.8:27b
+github.com,definitelytyped,community,"",qwen3.8:27b
+github.com,deprecatedgomodules,community,"",qwen3.8:27b
+github.com,deprecrated,community,"",qwen3.8:27b
+github.com,dequelabs,corp,Deque Systems Inc.,qwen3.8:27b
+github.com,devise-two-factor,community,"",qwen3.8:27b
+github.com,devlooped,community,"",qwen3.8:27b
+github.com,dflydev,community,"",qwen3.8:27b
+github.com,diagrams,community,"",qwen3.8:27b
+github.com,digitalbazaar,corp,"Digital Bazaar, Inc.",qwen3.8:27b
+github.com,dirs-dev,community,"",qwen3.8:27b
+github.com,discord-jda,community,"",qwen3.8:27b
+github.com,discourse,small_company,Discourse,qwen3.8:27b
+github.com,discoveryjs,community,"",qwen3.8:27b
+github.com,distribution,foundation,CNCF,qwen3.8:27b
+github.com,dius,small_company,DiUS Computing Pty Ltd,qwen3.8:27b
+github.com,django,foundation,Django,qwen3.8:27b
+github.com,dmlc,community,"",qwen3.8:27b
+github.com,dnsquery,community,"",qwen3.8:27b
+github.com,docker,corp,"Docker, Inc.",qwen3.8:27b
+github.com,docker-archive-public,corp,"Docker, Inc.",qwen3.8:27b
+github.com,dockyard,small_company,DockYard,qwen3.8:27b
+github.com,docopt,community,"",qwen3.8:27b
+github.com,doctrine,community,"",qwen3.8:27b
+github.com,doctrine-extensions,community,"",qwen3.8:27b
+github.com,dompdf,community,"",qwen3.8:27b
+github.com,doorkeeper-gem,community,"",qwen3.8:27b
+github.com,dotenv-rs,community,"",qwen3.8:27b
+github.com,dotenvx,small_company,dotenvx,qwen3.8:27b
+github.com,dotnet,corp,Microsoft,qwen3.8:27b
+github.com,drapergem,community,"",qwen3.8:27b
+github.com,dropbox,corp,Dropbox,qwen3.8:27b
+github.com,dropwizard,community,"",qwen3.8:27b
+github.com,drupal,foundation,Drupal,qwen3.8:27b
+github.com,drush-ops,community,"",qwen3.8:27b
+github.com,dry-rb,community,"",qwen3.8:27b
+github.com,duendearchive,corp,Duende Software,qwen3.8:27b
+github.com,easymock,community,"",qwen3.8:27b
+github.com,echojulia,community,"",qwen3.8:27b
+github.com,eclipse-aspectj,foundation,Eclipse,qwen3.8:27b
+github.com,eclipse-ee4j,foundation,Eclipse Foundation,qwen3.8:27b
+github.com,eclipse-paho,foundation,Eclipse,qwen3.8:27b
+github.com,eclipse-vertx,foundation,Eclipse,qwen3.8:27b
+github.com,ehcache,corp,"Terracotta, Inc.",qwen3.8:27b
+github.com,elastic,corp,Elastic,qwen3.8:27b
+github.com,electron,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,element-io,community,"",qwen3.8:27b
+github.com,elixir-ecto,community,"",qwen3.8:27b
+github.com,elixir-gettext,community,"",qwen3.8:27b
+github.com,elixir-grpc,community,"",qwen3.8:27b
+github.com,elixir-lang,community,"",qwen3.8:27b
+github.com,elixir-makeup,community,"",qwen3.8:27b
+github.com,elixir-mint,community,"",qwen3.8:27b
+github.com,elixir-plug,community,"",qwen3.8:27b
+github.com,elixir-tesla,community,"",qwen3.8:27b
+github.com,elixirmoney,community,"",qwen3.8:27b
+github.com,elixirs,community,"",qwen3.8:27b
+github.com,email-spec,community,"",qwen3.8:27b
+github.com,embarkstudios,small_company,Embark,qwen3.8:27b
+github.com,emotion-js,community,"",qwen3.8:27b
+github.com,enarx,unknown,"",qwen3.8:27b
+github.com,encode,small_company,Encode,qwen3.8:27b
+github.com,enquirer,community,"",qwen3.8:27b
+github.com,envoyproxy,foundation,CNCF,qwen3.8:27b
+github.com,erlef,foundation,Erlang Ecosystem Foundation,qwen3.8:27b
+github.com,es-shims,community,"",qwen3.8:27b
+github.com,eslint,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,eslint-community,community,"",qwen3.8:27b
+github.com,esri,corp,Esri,qwen3.8:27b
+github.com,estools,community,"",qwen3.8:27b
+github.com,etcd-io,foundation,CNCF,qwen3.8:27b
+github.com,eventemitter2,community,"",qwen3.8:27b
+github.com,eventmachine,community,"",qwen3.8:27b
+github.com,ex-aws,community,"",qwen3.8:27b
+github.com,ex-phone-number,unknown,"",qwen3.8:27b
+github.com,excon,community,"",qwen3.8:27b
+github.com,executablebooks,community,"",qwen3.8:27b
+github.com,exhammer,unknown,"",qwen3.8:27b
+github.com,expressjs,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,extent-framework,community,"",qwen3.8:27b
+github.com,eyre-rs,community,"",qwen3.8:27b
+github.com,facade,corp,Facade,qwen3.8:27b
+github.com,facebookarchive,corp,Meta,qwen3.8:27b
+github.com,facebookincubator,corp,Meta,qwen3.8:27b
+github.com,faker-ruby,community,"",qwen3.8:27b
+github.com,fakerphp,community,"",qwen3.8:27b
+github.com,fancy-regex,community,"",qwen3.8:27b
+github.com,fastapi,community,"",qwen3.8:27b
+github.com,fastavro,community,"",qwen3.8:27b
+github.com,fasterxml,small_company,"FasterXML, LLC",qwen3.8:27b
+github.com,fastify,community,"",qwen3.8:27b
+github.com,fastlane,community,"",qwen3.8:27b
+github.com,fastlane-community,community,"",qwen3.8:27b
+github.com,faye,community,"",qwen3.8:27b
+github.com,faylang,community,"",qwen3.8:27b
+github.com,ferrilab,community,"",qwen3.8:27b
+github.com,ferrite-fem,unknown,"",qwen3.8:27b
+github.com,ffaker,community,"",qwen3.8:27b
+github.com,ffi,community,"",qwen3.8:27b
+github.com,findbugsproject,community,"",qwen3.8:27b
+github.com,fingertips,unknown,"",qwen3.8:27b
+github.com,firebase,corp,Google,qwen3.8:27b
+github.com,fivetran,corp,Fivetran,qwen3.8:27b
+github.com,flapdoodle-oss,community,"",qwen3.8:27b
+github.com,flippercloud,small_company,Flipper Cloud,qwen3.8:27b
+github.com,flmnt,community,"",qwen3.8:27b
+github.com,floating-ui,community,"",qwen3.8:27b
+github.com,floraison,community,"",qwen3.8:27b
+github.com,fluent,foundation,Cloud Native Computing Foundation,qwen3.8:27b
+github.com,fluent-plugins-nursery,community,"",qwen3.8:27b
+github.com,fluentassertions,corp,Xceed,qwen3.8:27b
+github.com,fluentvalidation,community,"",qwen3.8:27b
+github.com,flutter,corp,Google,qwen3.8:27b
+github.com,flutter-team-archive,corp,Google,qwen3.8:27b
+github.com,flynn-archive,community,"",qwen3.8:27b
+github.com,flyway,corp,Redgate,qwen3.8:27b
+github.com,fmtlib,community,"",qwen3.8:27b
+github.com,fog,community,"",qwen3.8:27b
+github.com,follow-redirects,community,"",qwen3.8:27b
+github.com,fonttools,community,"",qwen3.8:27b
+github.com,form-data,community,"",qwen3.8:27b
+github.com,form3tech-oss,corp,Form3,qwen3.8:27b
+github.com,formidablelabs,corp,Nearform,qwen3.8:27b
+github.com,formtastic,community,"",qwen3.8:27b
+github.com,forwardemail,unknown,"",qwen3.8:27b
+github.com,fpco,small_company,FP Complete,qwen3.8:27b
+github.com,franela,community,"",qwen3.8:27b
+github.com,freerange,community,"",qwen3.8:27b
+github.com,fribidi,community,"",qwen3.8:27b
+github.com,friendsofphp,community,"",qwen3.8:27b
+github.com,friendsofsymfony,community,"",qwen3.8:27b
+github.com,fruitcake,corp,Fruitcake,qwen3.8:27b
+github.com,fsevents,community,"",qwen3.8:27b
+github.com,fsnotify,community,"",qwen3.8:27b
+github.com,fsspec,community,"",qwen3.8:27b
+github.com,fusesource,corp,FuseSource,qwen3.8:27b
+github.com,galoisinc,corp,"Galois, Inc.",qwen3.8:27b
+github.com,gemnasium,corp,GitLab,qwen3.8:27b
+github.com,gen-smtp,unknown,"",qwen3.8:27b
+github.com,getkin,community,"",qwen3.8:27b
+github.com,getsentry,corp,Sentry,qwen3.8:27b
+github.com,getshoptv,small_company,GetShop.TV,qwen3.8:27b
+github.com,gevent,community,"",qwen3.8:27b
+github.com,ghcjs,community,"",qwen3.8:27b
+github.com,gimli-rs,community,"",qwen3.8:27b
+github.com,gin-contrib,community,"",qwen3.8:27b
+github.com,gin-gonic,community,"",qwen3.8:27b
+github.com,giovineitalia,community,"",qwen3.8:27b
+github.com,github,corp,GitHub,qwen3.8:27b
+github.com,github-community-projects,corp,GitHub,qwen3.8:27b
+github.com,gitpython-developers,community,"",qwen3.8:27b
+github.com,gliderlabs,small_company,Glider Labs,qwen3.8:27b
+github.com,globalsign,corp,GlobalSign,qwen3.8:27b
+github.com,go-check,community,"",qwen3.8:27b
+github.com,go-errgo,community,"",qwen3.8:27b
+github.com,go-errors,community,"",qwen3.8:27b
+github.com,go-gcfg,community,"",qwen3.8:27b
+github.com,go-git,community,"",qwen3.8:27b
+github.com,go-gl,community,"",qwen3.8:27b
+github.com,go-gorm,community,"",qwen3.8:27b
+github.com,go-inf,community,"",qwen3.8:27b
+github.com,go-ini,community,"",qwen3.8:27b
+github.com,go-kit,community,"",qwen3.8:27b
+github.com,go-logfmt,community,"",qwen3.8:27b
+github.com,go-logr,community,"",qwen3.8:27b
+github.com,go-mgo,community,"",qwen3.8:27b
+github.com,go-ole,community,"",qwen3.8:27b
+github.com,go-openapi,community,"",qwen3.8:27b
+github.com,go-playground,community,"",qwen3.8:27b
+github.com,go-resty,community,"",qwen3.8:27b
+github.com,go-sql-driver,community,"",qwen3.8:27b
+github.com,go-stack,community,"",qwen3.8:27b
+github.com,go-task,community,"",qwen3.8:27b
+github.com,go-test,community,"",qwen3.8:27b
+github.com,go-tomb,community,"",qwen3.8:27b
+github.com,go-yaml,community,"",qwen3.8:27b
+github.com,gobuffalo,community,"",qwen3.8:27b
+github.com,godbus,community,"",qwen3.8:27b
+github.com,gofrs,community,"",qwen3.8:27b
+github.com,gogo,community,"",qwen3.8:27b
+github.com,golang,corp,Google,qwen3.8:27b
+github.com,golang-jwt,community,"",qwen3.8:27b
+github.com,golang-sql,community,"",qwen3.8:27b
+github.com,golangci,community,"",qwen3.8:27b
+github.com,gomodule,community,"",qwen3.8:27b
+github.com,gonum,community,"",qwen3.8:27b
+github.com,google,corp,Google,qwen3.8:27b
+github.com,googleapis,corp,Google,qwen3.8:27b
+github.com,googlearchive,corp,Google,qwen3.8:27b
+github.com,googlecloudplatform,corp,Google,qwen3.8:27b
+github.com,gophercloud,community,"",qwen3.8:27b
+github.com,gopherjs,community,"",qwen3.8:27b
+github.com,gorilla,community,"",qwen3.8:27b
+github.com,gotestyourself,community,"",qwen3.8:27b
+github.com,graphql,foundation,GraphQL Foundation,qwen3.8:27b
+github.com,graphql-python,community,"",qwen3.8:27b
+github.com,gristlabs,small_company,Grist Labs,qwen3.8:27b
+github.com,grpc,corp,Google,qwen3.8:27b
+github.com,grpc-ecosystem,corp,Google,qwen3.8:27b
+github.com,gtk2hs,community,"",qwen3.8:27b
+github.com,guard,community,"",qwen3.8:27b
+github.com,gulpjs,community,"",qwen3.8:27b
+github.com,guzzle,community,"",qwen3.8:27b
+github.com,h2database,community,"",qwen3.8:27b
+github.com,h5py,community,"",qwen3.8:27b
+github.com,hackage-trustees,foundation,Haskell,qwen3.8:27b
+github.com,hamcrest,community,"",qwen3.8:27b
+github.com,haml,community,"",qwen3.8:27b
+github.com,handlebars-lang,community,"",qwen3.8:27b
+github.com,hapijs,community,"",qwen3.8:27b
+github.com,happstack,community,"",qwen3.8:27b
+github.com,harfbuzz,foundation,The Linux Foundation,qwen3.8:27b
+github.com,hashicorp,corp,HashiCorp,qwen3.8:27b
+github.com,hashie,community,"",qwen3.8:27b
+github.com,haskell,foundation,Haskell,qwen3.8:27b
+github.com,haskell-checkers,community,"",qwen3.8:27b
+github.com,haskell-compat,community,"",qwen3.8:27b
+github.com,haskell-crypto,community,"",qwen3.8:27b
+github.com,haskell-cryptography,community,"",qwen3.8:27b
+github.com,haskell-distributed,community,"",qwen3.8:27b
+github.com,haskell-fswatch,community,"",qwen3.8:27b
+github.com,haskell-game,community,"",qwen3.8:27b
+github.com,haskell-github-trust,foundation,Haskell,qwen3.8:27b
+github.com,haskell-hint,community,"",qwen3.8:27b
+github.com,haskell-hvr,community,"",qwen3.8:27b
+github.com,haskell-numerics,community,"",qwen3.8:27b
+github.com,haskell-opengl,community,"",qwen3.8:27b
+github.com,haskell-party,community,"",qwen3.8:27b
+github.com,haskell-pkg-janitors,community,"",qwen3.8:27b
+github.com,haskell-prettyprinter,community,"",qwen3.8:27b
+github.com,haskell-servant,community,"",qwen3.8:27b
+github.com,haskell-suite,community,"",qwen3.8:27b
+github.com,haskell-tls,community,"",qwen3.8:27b
+github.com,haskell-unordered-containers,foundation,Haskell,qwen3.8:27b
+github.com,haskell-webdriver,community,"",qwen3.8:27b
+github.com,haskellari,community,"",qwen3.8:27b
+github.com,haxml,community,"",qwen3.8:27b
+github.com,hazelcast,corp,Hazelcast,qwen3.8:27b
+github.com,hdbc,community,"",qwen3.8:27b
+github.com,hdfgroup,small_company,The HDF Group,qwen3.8:27b
+github.com,hdrhistogram,community,"",qwen3.8:27b
+github.com,heartcombo,community,"",qwen3.8:27b
+github.com,hedgehogqa,small_company,Hedgehog,qwen3.8:27b
+github.com,here-be,community,"",qwen3.8:27b
+github.com,hermit-os,community,"",qwen3.8:27b
+github.com,heroku,corp,Salesforce,qwen3.8:27b
+github.com,hexpm,foundation,Erlang Ecosystem Foundation,qwen3.8:27b
+github.com,hibernate,corp,Red Hat,qwen3.8:27b
+github.com,hickory-dns,community,"",qwen3.8:27b
+github.com,highlightjs,community,"",qwen3.8:27b
+github.com,hledgerorg,community,"",qwen3.8:27b
+github.com,holepunchto,small_company,Holepunch,qwen3.8:27b
+github.com,holoviz,foundation,NumFOCUS,qwen3.8:27b
+github.com,homebrew,community,"",qwen3.8:27b
+github.com,houseabsolute,community,"",qwen3.8:27b
+github.com,hpcloud,corp,Hewlett Packard Enterprise,qwen3.8:27b
+github.com,hslua,community,"",qwen3.8:27b
+github.com,hspec,community,"",qwen3.8:27b
+github.com,html5lib,community,"",qwen3.8:27b
+github.com,htmlunit,community,"",qwen3.8:27b
+github.com,http-interop,community,"",qwen3.8:27b
+github.com,http-party,community,"",qwen3.8:27b
+github.com,httplib2,community,"",qwen3.8:27b
+github.com,httprb,community,"",qwen3.8:27b
+github.com,hudl,corp,Hudl,qwen3.8:27b
+github.com,huggingface,corp,Hugging Face,qwen3.8:27b
+github.com,humanizr,community,"",qwen3.8:27b
+github.com,humanwhocodes,community,"",qwen3.8:27b
+github.com,hvac,corp,HashiCorp,qwen3.8:27b
+github.com,hyperium,community,"",qwen3.8:27b
+github.com,i18next,community,"",qwen3.8:27b
+github.com,ibm,corp,IBM,qwen3.8:27b
+github.com,icalendar,community,"",qwen3.8:27b
+github.com,ice-cube-ruby,community,"",qwen3.8:27b
+github.com,ifwe,corp,MeetMe,qwen3.8:27b
+github.com,iitis,institution,"Institute of Theoretical and Applied Informatics, Polish Academy of Sciences",qwen3.8:27b
+github.com,illuminate,corp,Laravel LLC,qwen3.8:27b
+github.com,image-rs,community,"",qwen3.8:27b
+github.com,imageio,community,"",qwen3.8:27b
+github.com,immerjs,community,"",qwen3.8:27b
+github.com,immutable-js,community,"",qwen3.8:27b
+github.com,import-js,community,"",qwen3.8:27b
+github.com,incenteev,corp,Incenteev,qwen3.8:27b
+github.com,indexmap-rs,community,"",qwen3.8:27b
+github.com,indigounited,community,"",qwen3.8:27b
+github.com,influxdata,corp,InfluxData,qwen3.8:27b
+github.com,inspect-js,community,"",qwen3.8:27b
+github.com,inspiredware,small_company,Inspiredware,qwen3.8:27b
+github.com,instaclick,corp,Instaclick Inc.,qwen3.8:27b
+github.com,intelpython,corp,Intel,qwen3.8:27b
+github.com,intervention,community,"",qwen3.8:27b
+github.com,invenia,small_company,Invenia Technical Computing,qwen3.8:27b
+github.com,invertase,small_company,Invertase,qwen3.8:27b
+github.com,ipaddress-gem,community,"",qwen3.8:27b
+github.com,ipython,foundation,Python Software Foundation,qwen3.8:27b
+github.com,iqlusioninc,small_company,iqlusion,qwen3.8:27b
+github.com,istanbuljs,community,"",qwen3.8:27b
+github.com,itext,corp,iText,qwen3.8:27b
+github.com,ivx,unknown,"",qwen3.8:27b
+github.com,jakartaee,foundation,Eclipse Foundation,qwen3.8:27b
+github.com,jakejs,community,"",qwen3.8:27b
+github.com,janino-compiler,community,"",qwen3.8:27b
+github.com,jaspersoft,corp,TIBCO Software,qwen3.8:27b
+github.com,jasypt,community,"",qwen3.8:27b
+github.com,java-native-access,community,"",qwen3.8:27b
+github.com,javaee,corp,Oracle,qwen3.8:27b
+github.com,jawah,community,"",qwen3.8:27b
+github.com,jaxen-xpath,community,"",qwen3.8:27b
+github.com,jboss,corp,Red Hat,qwen3.8:27b
+github.com,jboss-javassist,corp,Red Hat,qwen3.8:27b
+github.com,jboss-logging,corp,Red Hat,qwen3.8:27b
+github.com,jelly-beam,unknown,"",qwen3.8:27b
+github.com,jersey,corp,Eclipse Foundation,qwen3.8:27b
+github.com,jest-community,corp,Meta,qwen3.8:27b
+github.com,jestjs,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,jetbrains,corp,JetBrains,qwen3.8:27b
+github.com,jettison-json,corp,Codehaus,qwen3.8:27b
+github.com,jetty,foundation,Eclipse,qwen3.8:27b
+github.com,jhipster,community,"",qwen3.8:27b
+github.com,jline,community,"",qwen3.8:27b
+github.com,jmespath,community,"",qwen3.8:27b
+github.com,jmockit,community,"",qwen3.8:27b
+github.com,jni-rs,community,"",qwen3.8:27b
+github.com,joblib,community,"",qwen3.8:27b
+github.com,jodaorg,community,"",qwen3.8:27b
+github.com,joken-elixir,community,"",qwen3.8:27b
+github.com,jolokia,community,"",qwen3.8:27b
+github.com,jooq,corp,DataGrip,qwen3.8:27b
+github.com,jquery,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,jquery-ui-rails,community,"",qwen3.8:27b
+github.com,js-cookie,community,"",qwen3.8:27b
+github.com,jscommunity,community,"",qwen3.8:27b
+github.com,jsdom,community,"",qwen3.8:27b
+github.com,jshttp,foundation,OpenJS Foundation,manual
+github.com,jslicense,community,"",qwen3.8:27b
+github.com,json-iterator,community,"",qwen3.8:27b
+github.com,json-path,community,"",qwen3.8:27b
+github.com,json5,community,"",qwen3.8:27b
+github.com,jsonapi-rb,community,"",qwen3.8:27b
+github.com,jsonpath-ng,community,"",qwen3.8:27b
+github.com,jsonrainbow,community,"",qwen3.8:27b
+github.com,jswebtools,community,"",qwen3.8:27b
+github.com,jsx-eslint,community,"",qwen3.8:27b
+github.com,juliaarrays,community,"",qwen3.8:27b
+github.com,juliaastro,community,"",qwen3.8:27b
+github.com,juliaattic,community,"",qwen3.8:27b
+github.com,juliaberry,community,"",qwen3.8:27b
+github.com,juliacloud,community,"",qwen3.8:27b
+github.com,juliacollections,community,"",qwen3.8:27b
+github.com,juliacrypto,community,"",qwen3.8:27b
+github.com,juliadata,community,"",qwen3.8:27b
+github.com,juliadatabases,community,"",qwen3.8:27b
+github.com,juliadiff,community,"",qwen3.8:27b
+github.com,juliadocs,community,"",qwen3.8:27b
+github.com,juliadynamics,community,"",qwen3.8:27b
+github.com,juliaenergy,community,"",qwen3.8:27b
+github.com,juliageo,community,"",qwen3.8:27b
+github.com,juliageometry,community,"",qwen3.8:27b
+github.com,juliagpu,community,"",qwen3.8:27b
+github.com,juliagraphics,community,"",qwen3.8:27b
+github.com,juliagraphs,community,"",qwen3.8:27b
+github.com,juliaimages,community,"",qwen3.8:27b
+github.com,juliainterop,community,"",qwen3.8:27b
+github.com,juliainv,community,"",qwen3.8:27b
+github.com,juliaio,community,"",qwen3.8:27b
+github.com,julialang,foundation,NumFOCUS,manual
+github.com,juliaml,community,"",qwen3.8:27b
+github.com,julianlsolvers,community,"",qwen3.8:27b
+github.com,juliaopt,community,"",qwen3.8:27b
+github.com,juliapackaging,community,"",qwen3.8:27b
+github.com,juliaplots,community,"",qwen3.8:27b
+github.com,juliapolyhedra,community,"",qwen3.8:27b
+github.com,juliapomdp,community,"",qwen3.8:27b
+github.com,juliarobotics,community,"",qwen3.8:27b
+github.com,juliasmoothoptimizers,community,"",qwen3.8:27b
+github.com,juliastats,community,"",qwen3.8:27b
+github.com,juliastring,community,"",qwen3.8:27b
+github.com,juliatext,community,"",qwen3.8:27b
+github.com,juliaweb,community,"",qwen3.8:27b
+github.com,jump-dev,community,"",qwen3.8:27b
+github.com,junit-team,community,"",qwen3.8:27b
+github.com,junolab,community,"",qwen3.8:27b
+github.com,jupyter,foundation,NumFOCUS,qwen3.8:27b
+github.com,jupyter-server,foundation,Linux Foundation,qwen3.8:27b
+github.com,jupyter-widgets,foundation,NumFOCUS,qwen3.8:27b
+github.com,jupyterlab,foundation,Linux Foundation,qwen3.8:27b
+github.com,jwt,community,"",qwen3.8:27b
+github.com,jwtk,community,"",qwen3.8:27b
+github.com,kafka4beam,unknown,"",qwen3.8:27b
+github.com,kafkaex,community,"",qwen3.8:27b
+github.com,kaminari,community,"",qwen3.8:27b
+github.com,katharostech,unknown,"",qwen3.8:27b
+github.com,kballard,community,"",qwen3.8:27b
+github.com,kbrw,unknown,"",qwen3.8:27b
+github.com,kensho-technologies,corp,Kensho Technologies,qwen3.8:27b
+github.com,keras-team,foundation,Linux Foundation,qwen3.8:27b
+github.com,knapsackpro,small_company,Knapsack Pro,qwen3.8:27b
+github.com,known-css,community,"",qwen3.8:27b
+github.com,knplabs,small_company,KNP Labs,qwen3.8:27b
+github.com,kong,corp,Kong Inc.,qwen3.8:27b
+github.com,konsorten,small_company,konsorten,qwen3.8:27b
+github.com,kotlin,corp,JetBrains,qwen3.8:27b
+github.com,kozea,small_company,Kozea,qwen3.8:27b
+github.com,kramdown,community,"",qwen3.8:27b
+github.com,krb5,unknown,"",qwen3.8:27b
+github.com,ku-fpg,institution,University of Kansas,qwen3.8:27b
+github.com,kubernetes,foundation,Cloud Native Computing Foundation,qwen3.8:27b
+github.com,kubernetes-client,foundation,CNCF,qwen3.8:27b
+github.com,kubernetes-sigs,foundation,CNCF,qwen3.8:27b
+github.com,kul-optec,institution,KU Leuven,qwen3.8:27b
+github.com,labstack,small_company,LabStack LLC,qwen3.8:27b
+github.com,laminas,foundation,Linux Foundation,qwen3.8:27b
+github.com,langchain-ai,corp,"LangChain, Inc.",qwen3.8:27b
+github.com,larastan,community,"",qwen3.8:27b
+github.com,laravel,corp,Laravel LLC,qwen3.8:27b
+github.com,laravelcollective,community,"",qwen3.8:27b
+github.com,lens,community,"",qwen3.8:27b
+github.com,less,community,"",qwen3.8:27b
+github.com,lexik,community,"",qwen3.8:27b
+github.com,lib,community,"",qwen3.8:27b
+github.com,libevent,community,"",qwen3.8:27b
+github.com,libexpat,community,"",qwen3.8:27b
+github.com,libffi,community,"",qwen3.8:27b
+github.com,libgdx,community,"",qwen3.8:27b
+github.com,libgeos,community,"",qwen3.8:27b
+github.com,libgit2,community,"",qwen3.8:27b
+github.com,librariesio,small_company,Libraries.io,qwen3.8:27b
+github.com,libssh2,community,"",qwen3.8:27b
+github.com,libuv,community,"",qwen3.8:27b
+github.com,libvips,community,"",qwen3.8:27b
+github.com,libwww-perl,community,"",manual
+github.com,licensee,community,"",qwen3.8:27b
+github.com,lightbend,corp,Lightbend,qwen3.8:27b
+github.com,lightstep,corp,Lightstep,qwen3.8:27b
+github.com,liip,corp,Liip AG,qwen3.8:27b
+github.com,lint-staged,community,"",qwen3.8:27b
+github.com,liquibase,corp,Liquibase Inc.,qwen3.8:27b
+github.com,listr2,community,"",qwen3.8:27b
+github.com,litejs,community,"",qwen3.8:27b
+github.com,litl,small_company,litl,qwen3.8:27b
+github.com,livewire,community,"",qwen3.8:27b
+github.com,llvm,foundation,LLVM,qwen3.8:27b
+github.com,lmax-exchange,corp,LMAX Exchange,qwen3.8:27b
+github.com,lodash,community,"",qwen3.8:27b
+github.com,logfellow,corp,Logstash,qwen3.8:27b
+github.com,lostisland,community,"",qwen3.8:27b
+github.com,luckypennysoftware,small_company,Lucky Penny Software LLC,qwen3.8:27b
+github.com,lxml,community,"",qwen3.8:27b
+github.com,lyft,corp,Lyft,qwen3.8:27b
+github.com,lysine-dev,foundation,Commonhaus,qwen3.8:27b
+github.com,lz4,community,"",qwen3.8:27b
+github.com,made-in-common,community,"",qwen3.8:27b
+github.com,madsjulia,community,"",qwen3.8:27b
+github.com,magicstack,corp,MagicStack,qwen3.8:27b
+github.com,mailru,corp,VK,qwen3.8:27b
+github.com,manageiq,small_company,ManageIQ,qwen3.8:27b
+github.com,mapbox,corp,Mapbox,qwen3.8:27b
+github.com,mapstruct,community,"",qwen3.8:27b
+github.com,mariadb-corporation,corp,MariaDB Corporation,qwen3.8:27b
+github.com,markdown-it,community,"",qwen3.8:27b
+github.com,markedjs,community,"",qwen3.8:27b
+github.com,marshmallow-code,community,"",qwen3.8:27b
+github.com,masterminds,community,"",qwen3.8:27b
+github.com,material-foundation,corp,Google,qwen3.8:27b
+github.com,matplotlib,foundation,NumFOCUS,qwen3.8:27b
+github.com,maxmind,corp,MaxMind,qwen3.8:27b
+github.com,mdn,foundation,Mozilla,qwen3.8:27b
+github.com,mdx-js,community,"",qwen3.8:27b
+github.com,meta,corp,Meta,qwen3.8:27b
+github.com,metrics-rs,community,"",qwen3.8:27b
+github.com,mhs,small_company,Mutually Human,qwen3.8:27b
+github.com,microcosm-cc,small_company,Microcosm,qwen3.8:27b
+github.com,micromark,community,"",qwen3.8:27b
+github.com,micromatch,community,"",qwen3.8:27b
+github.com,micrometer-metrics,corp,Micrometer,qwen3.8:27b
+github.com,microsoft,corp,Microsoft,qwen3.8:27b
+github.com,mime-types,community,"",qwen3.8:27b
+github.com,mimemagicrb,community,"",qwen3.8:27b
+github.com,minimagick,community,"",qwen3.8:27b
+github.com,minimistjs,community,"",qwen3.8:27b
+github.com,miniprofiler,community,"",qwen3.8:27b
+github.com,minitest,community,"",qwen3.8:27b
+github.com,minkphp,community,"",qwen3.8:27b
+github.com,mistifyio,small_company,Mistify,qwen3.8:27b
+github.com,moby,corp,"Docker, Inc.",qwen3.8:27b
+github.com,mochajs,foundation,OpenJS Foundation,manual
+github.com,mochi,corp,"Mochi Media, Inc.",qwen3.8:27b
+github.com,mockery,community,"",qwen3.8:27b
+github.com,mockito,community,"",qwen3.8:27b
+github.com,mockk,community,"",qwen3.8:27b
+github.com,modelmapper,community,"",qwen3.8:27b
+github.com,modern-go,community,"",qwen3.8:27b
+github.com,mojolicious,community,"",qwen3.8:27b
+github.com,moment,community,"",qwen3.8:27b
+github.com,moneyphp,community,"",qwen3.8:27b
+github.com,mongodb,corp,MongoDB Inc.,qwen3.8:27b
+github.com,mongodb-haskell,community,"",qwen3.8:27b
+github.com,moose,community,"",qwen3.8:27b
+github.com,more-itertools,community,"",qwen3.8:27b
+github.com,mosek,corp,MOSEK ApS,qwen3.8:27b
+github.com,moxystudio,small_company,MOXY,qwen3.8:27b
+github.com,moya,community,"",qwen3.8:27b
+github.com,mozilla,foundation,Mozilla,qwen3.8:27b
+github.com,mpdf,community,"",qwen3.8:27b
+github.com,mpmath,community,"",qwen3.8:27b
+github.com,msgpack,community,"",qwen3.8:27b
+github.com,mui,small_company,MUI,qwen3.8:27b
+github.com,mustache,community,"",qwen3.8:27b
+github.com,mybatis,foundation,Apache Software Foundation,qwen3.8:27b
+github.com,myclabs,community,"",qwen3.8:27b
+github.com,myintervals,small_company,Intervals,qwen3.8:27b
+github.com,mysql,corp,Oracle Corporation,qwen3.8:27b
+github.com,namshi,corp,Namshi,qwen3.8:27b
+github.com,nanopb,community,"",qwen3.8:27b
+github.com,nats-io,corp,Synadia,qwen3.8:27b
+github.com,naturalintelligence,community,"",qwen3.8:27b
+github.com,near,small_company,NEAR Protocol,qwen3.8:27b
+github.com,nelmio,small_company,Nelmio,qwen3.8:27b
+github.com,net-ssh,community,"",qwen3.8:27b
+github.com,netplex,community,"",qwen3.8:27b
+github.com,nette,community,"",qwen3.8:27b
+github.com,netty,community,"",qwen3.8:27b
+github.com,networkx,foundation,NumFOCUS,qwen3.8:27b
+github.com,newrelic,corp,New Relic,qwen3.8:27b
+github.com,nghttp2,community,"",qwen3.8:27b
+github.com,ninenines,community,"",qwen3.8:27b
+github.com,nix-rust,community,"",qwen3.8:27b
+github.com,nlog,community,"",qwen3.8:27b
+github.com,nltk,community,"",qwen3.8:27b
+github.com,node-fetch,community,"",qwen3.8:27b
+github.com,node-formidable,community,"",qwen3.8:27b
+github.com,node-modules,community,"",qwen3.8:27b
+github.com,nodeca,community,"",qwen3.8:27b
+github.com,nodejs,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,nodelib,community,"",qwen3.8:27b
+github.com,noderedis,community,"",qwen3.8:27b
+github.com,noredink,corp,NoRedInk,qwen3.8:27b
+github.com,normalize,unknown,"",qwen3.8:27b
+github.com,nose-devs,community,"",qwen3.8:27b
+github.com,notify-rs,community,"",qwen3.8:27b
+github.com,novotnyllc,small_company,Claire Novotny LLC,qwen3.8:27b
+github.com,npgsql,community,"",qwen3.8:27b
+github.com,npm,corp,GitHub,qwen3.8:27b
+github.com,npm-dom,community,"",qwen3.8:27b
+github.com,nrwl,corp,Nx,qwen3.8:27b
+github.com,nucleic,community,"",qwen3.8:27b
+github.com,nuget,corp,Microsoft,qwen3.8:27b
+github.com,nullus157,community,"",qwen3.8:27b
+github.com,numba,foundation,NumFOCUS,qwen3.8:27b
+github.com,numpy,foundation,NumFOCUS,qwen3.8:27b
+github.com,nunit,community,"",qwen3.8:27b
+github.com,nushell,community,"",qwen3.8:27b
+github.com,nytimes,corp,The New York Times Company,qwen3.8:27b
+github.com,oauthlib,community,"",qwen3.8:27b
+github.com,octokit,corp,GitHub,qwen3.8:27b
+github.com,oklog,community,"",qwen3.8:27b
+github.com,omniauth,community,"",qwen3.8:27b
+github.com,omnilib,community,"",qwen3.8:27b
+github.com,onlxltd,small_company,ON LX Limited,qwen3.8:27b
+github.com,open-telemetry,foundation,CNCF,qwen3.8:27b
+github.com,openai,corp,OpenAI,qwen3.8:27b
+github.com,opencontainers,foundation,Linux Foundation,qwen3.8:27b
+github.com,opencv,foundation,OpenCV Foundation,qwen3.8:27b
+github.com,openhistogram,unknown,"",qwen3.8:27b
+github.com,openid,foundation,OpenID,qwen3.8:27b
+github.com,openjdk,community,"",qwen3.8:27b
+github.com,openmathlib,unknown,"",qwen3.8:27b
+github.com,opensearch-project,foundation,OpenSearch Foundation,qwen3.8:27b
+github.com,openssl,foundation,OpenSSL Foundation,qwen3.8:27b
+github.com,opentracing,foundation,CNCF,qwen3.8:27b
+github.com,opentracing-contrib,community,"",qwen3.8:27b
+github.com,openzipkin,community,"",qwen3.8:27b
+github.com,openzipkin-contrib,community,"",qwen3.8:27b
+github.com,opis,community,"",qwen3.8:27b
+github.com,oracle,corp,Oracle Corporation,qwen3.8:27b
+github.com,orphan-oss,community,"",qwen3.8:27b
+github.com,owo-colors,community,"",qwen3.8:27b
+github.com,pact-foundation,foundation,Pact Foundation,qwen3.8:27b
+github.com,pagehelper-org,community,"",qwen3.8:27b
+github.com,pallets,community,"",qwen3.8:27b
+github.com,pallets-eco,community,"",qwen3.8:27b
+github.com,pandas-dev,foundation,NumFOCUS,qwen3.8:27b
+github.com,paper-trail-gem,community,"",qwen3.8:27b
+github.com,paragonie,small_company,Paragon Initiative Enterprises,qwen3.8:27b
+github.com,paramiko,community,"",qwen3.8:27b
+github.com,paratestphp,community,"",qwen3.8:27b
+github.com,paritytech,corp,Parity Technologies,qwen3.8:27b
+github.com,pdepend,community,"",qwen3.8:27b
+github.com,pear,foundation,Pear,qwen3.8:27b
+github.com,perfectline,small_company,PerfectLine,qwen3.8:27b
+github.com,performancecopilot,community,"",qwen3.8:27b
+github.com,perl,foundation,Perl,qwen3.8:27b
+github.com,perl5-dbi,community,"",manual
+github.com,pest-parser,community,"",qwen3.8:27b
+github.com,petgraph,community,"",qwen3.8:27b
+github.com,petitparser,community,"",qwen3.8:27b
+github.com,pexpect,community,"",qwen3.8:27b
+github.com,pganalyze,small_company,pganalyze,qwen3.8:27b
+github.com,pgjdbc,community,"",qwen3.8:27b
+github.com,phar-io,community,"",qwen3.8:27b
+github.com,phoenixframework,community,"",qwen3.8:27b
+github.com,php-amqplib,community,"",qwen3.8:27b
+github.com,php-cs-fixer,corp,Symfony,qwen3.8:27b
+github.com,php-debugbar,community,"",qwen3.8:27b
+github.com,php-di,community,"",qwen3.8:27b
+github.com,php-fig,community,"",qwen3.8:27b
+github.com,php-http,community,"",qwen3.8:27b
+github.com,php-imagine,community,"",qwen3.8:27b
+github.com,php-parallel-lint,community,"",qwen3.8:27b
+github.com,php-webdriver,community,"",qwen3.8:27b
+github.com,phpcompatibility,community,"",qwen3.8:27b
+github.com,phpcsstandards,community,"",qwen3.8:27b
+github.com,phpdocumentor,community,"",qwen3.8:27b
+github.com,phpdotenv,community,"",qwen3.8:27b
+github.com,phpmailer,community,"",qwen3.8:27b
+github.com,phpmd,community,"",qwen3.8:27b
+github.com,phpoffice,community,"",qwen3.8:27b
+github.com,phpseclib,community,"",qwen3.8:27b
+github.com,phpspec,community,"",qwen3.8:27b
+github.com,phpstan,community,"",qwen3.8:27b
+github.com,pillarjs,corp,Pillar Security,qwen3.8:27b
+github.com,pinojs,community,"",qwen3.8:27b
+github.com,pivotal,corp,Pivotal,qwen3.8:27b
+github.com,pkg,community,"",qwen3.8:27b
+github.com,pkgjs,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,plotly,corp,Plotly,qwen3.8:27b
+github.com,plotters-rs,community,"",qwen3.8:27b
+github.com,plurals,community,"",qwen3.8:27b
+github.com,pngjs,community,"",qwen3.8:27b
+github.com,pnpm,community,"",qwen3.8:27b
+github.com,podigee,corp,Podigee,qwen3.8:27b
+github.com,pointfreeco,small_company,Point-Free,qwen3.8:27b
+github.com,postcss,community,"",qwen3.8:27b
+github.com,powermock,community,"",qwen3.8:27b
+github.com,prawnpdf,community,"",qwen3.8:27b
+github.com,pre-commit,community,"",qwen3.8:27b
+github.com,prebuild,community,"",qwen3.8:27b
+github.com,predis,community,"",qwen3.8:27b
+github.com,premailer,community,"",qwen3.8:27b
+github.com,prettier,community,"",qwen3.8:27b
+github.com,prettytable,community,"",qwen3.8:27b
+github.com,primefaces,corp,PrimeTek,qwen3.8:27b
+github.com,primus,community,"",qwen3.8:27b
+github.com,prismjs,community,"",qwen3.8:27b
+github.com,projectlombok,community,"",qwen3.8:27b
+github.com,prometheus,foundation,Cloud Native Computing Foundation,qwen3.8:27b
+github.com,prometheus-erl,community,"",qwen3.8:27b
+github.com,prometheus-junkyard,foundation,CNCF,qwen3.8:27b
+github.com,prompt-toolkit,community,"",qwen3.8:27b
+github.com,proptest-rs,community,"",qwen3.8:27b
+github.com,protobufjs,community,"",qwen3.8:27b
+github.com,protocolbuffers,corp,Google,qwen3.8:27b
+github.com,protolude,community,"",qwen3.8:27b
+github.com,pry,community,"",qwen3.8:27b
+github.com,psf,foundation,Python Software Foundation,qwen3.8:27b
+github.com,psycopg,community,"",qwen3.8:27b
+github.com,public-law,unknown,"",qwen3.8:27b
+github.com,puerkitobio,community,"",qwen3.8:27b
+github.com,pugjs,community,"",qwen3.8:27b
+github.com,pulldown-cmark,community,"",qwen3.8:27b
+github.com,puma,community,"",qwen3.8:27b
+github.com,puppeteer,corp,Google,qwen3.8:27b
+github.com,puppetlabs,corp,Perforce Software,qwen3.8:27b
+github.com,purple-devs,unknown,"",qwen3.8:27b
+github.com,pusher,corp,Pusher,qwen3.8:27b
+github.com,pyasn1,community,"",qwen3.8:27b
+github.com,pyca,community,"",qwen3.8:27b
+github.com,pycqa,community,"",qwen3.8:27b
+github.com,pydantic,small_company,Pydantic,qwen3.8:27b
+github.com,pydata,foundation,NumFOCUS,qwen3.8:27b
+github.com,pygithub,community,"",qwen3.8:27b
+github.com,pygments,community,"",qwen3.8:27b
+github.com,pylint-dev,community,"",qwen3.8:27b
+github.com,pymssql,community,"",qwen3.8:27b
+github.com,pymysql,community,"",qwen3.8:27b
+github.com,pyo3,community,"",qwen3.8:27b
+github.com,pypa,foundation,Python Software Foundation,qwen3.8:27b
+github.com,pyparsing,community,"",qwen3.8:27b
+github.com,pyproj4,community,"",qwen3.8:27b
+github.com,pytables,community,"",qwen3.8:27b
+github.com,pytest-dev,community,"",qwen3.8:27b
+github.com,python,foundation,Python Software Foundation,qwen3.8:27b
+github.com,python-attrs,community,"",qwen3.8:27b
+github.com,python-babel,community,"",manual
+github.com,python-cffi,community,"",qwen3.8:27b
+github.com,python-distro,community,"",qwen3.8:27b
+github.com,python-excel,unknown,"",qwen3.8:27b
+github.com,python-greenlet,community,"",qwen3.8:27b
+github.com,python-hyper,community,"",qwen3.8:27b
+github.com,python-jsonschema,community,"",qwen3.8:27b
+github.com,python-lz4,community,"",qwen3.8:27b
+github.com,python-markdown,community,"",qwen3.8:27b
+github.com,python-pendulum,community,"",qwen3.8:27b
+github.com,python-pillow,community,"",qwen3.8:27b
+github.com,python-poetry,community,"",qwen3.8:27b
+github.com,python-rope,community,"",qwen3.8:27b
+github.com,python-semver,community,"",qwen3.8:27b
+github.com,python-trio,community,"",qwen3.8:27b
+github.com,python-websockets,community,"",qwen3.8:27b
+github.com,pytoolz,community,"",qwen3.8:27b
+github.com,pytorch,foundation,Linux Foundation,qwen3.8:27b
+github.com,pywavelets,community,"",qwen3.8:27b
+github.com,qfpl,institution,University of Queensland,qwen3.8:27b
+github.com,qiniu,corp,Qiniu Cloud,qwen3.8:27b
+github.com,qlustered,unknown,"",qwen3.8:27b
+github.com,qos-ch,corp,QOS.CH,qwen3.8:27b
+github.com,qtproject,corp,The Qt Company,qwen3.8:27b
+github.com,quantecon,community,"",qwen3.8:27b
+github.com,quarkusio,corp,Red Hat,qwen3.8:27b
+github.com,quartz-scheduler,foundation,Apache Software Foundation,qwen3.8:27b
+github.com,querydsl,corp,Querydsl,qwen3.8:27b
+github.com,queryverse,community,"",qwen3.8:27b
+github.com,quick,community,"",qwen3.8:27b
+github.com,rabbitmq,corp,VMware,qwen3.8:27b
+github.com,rack,community,"",qwen3.8:27b
+github.com,radix-ui,corp,WorkOS,qwen3.8:27b
+github.com,rails,foundation,Rails Foundation,qwen3.8:27b
+github.com,rails-api,community,"",qwen3.8:27b
+github.com,ramda,community,"",qwen3.8:27b
+github.com,rapidfuzz,community,"",qwen3.8:27b
+github.com,rawify,community,"",qwen3.8:27b
+github.com,rayon-rs,community,"",qwen3.8:27b
+github.com,react,corp,Meta,qwen3.8:27b
+github.com,react-bootstrap,community,"",qwen3.8:27b
+github.com,react-hook-form,community,"",qwen3.8:27b
+github.com,react-native-community,community,"",qwen3.8:27b
+github.com,reactivecocoa,community,"",qwen3.8:27b
+github.com,reactivex,community,"",qwen3.8:27b
+github.com,reactjs,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,reactor,corp,VMware,qwen3.8:27b
+github.com,reactphp,community,"",qwen3.8:27b
+github.com,readthedocs,small_company,"Read the Docs, Inc.",qwen3.8:27b
+github.com,realm,corp,Realm,qwen3.8:27b
+github.com,rectorphp,community,"",qwen3.8:27b
+github.com,redis,corp,Redis Ltd.,qwen3.8:27b
+github.com,redis-rb,community,"",qwen3.8:27b
+github.com,redis-store,community,"",qwen3.8:27b
+github.com,redisson,small_company,Redisson,qwen3.8:27b
+github.com,reduxjs,community,"",qwen3.8:27b
+github.com,regexhq,community,"",qwen3.8:27b
+github.com,remarkjs,community,"",qwen3.8:27b
+github.com,remix-run,corp,Remix Software,qwen3.8:27b
+github.com,request,community,"",qwen3.8:27b
+github.com,requests,community,"",qwen3.8:27b
+github.com,resque,community,"",qwen3.8:27b
+github.com,rest-assured,community,"",qwen3.8:27b
+github.com,rest-client,community,"",qwen3.8:27b
+github.com,resteasy,corp,Red Hat,qwen3.8:27b
+github.com,restforce,community,"",qwen3.8:27b
+github.com,restsharp,community,"",qwen3.8:27b
+github.com,riverline,unknown,"",qwen3.8:27b
+github.com,rize,unknown,"",qwen3.8:27b
+github.com,rkyv,community,"",qwen3.8:27b
+github.com,rmagick,community,"",qwen3.8:27b
+github.com,roave,small_company,"Roave, LLC",qwen3.8:27b
+github.com,robolectric,community,"",qwen3.8:27b
+github.com,rollbar,corp,Rollbar,qwen3.8:27b
+github.com,rollup,community,"",qwen3.8:27b
+github.com,ron-rs,community,"",qwen3.8:27b
+github.com,roo-rb,community,"",qwen3.8:27b
+github.com,rouge-ruby,community,"",qwen3.8:27b
+github.com,rrweb-io,community,"",qwen3.8:27b
+github.com,rsocket,foundation,Linux Foundation,qwen3.8:27b
+github.com,rspec,community,"",qwen3.8:27b
+github.com,rubocop,community,"",qwen3.8:27b
+github.com,ruby,foundation,Ruby Central,qwen3.8:27b
+github.com,ruby-amqp,community,"",qwen3.8:27b
+github.com,ruby-concurrency,community,"",qwen3.8:27b
+github.com,ruby-debug,community,"",qwen3.8:27b
+github.com,ruby-gettext,community,"",qwen3.8:27b
+github.com,ruby-git,community,"",qwen3.8:27b
+github.com,ruby-grape,community,"",qwen3.8:27b
+github.com,ruby-i18n,community,"",qwen3.8:27b
+github.com,ruby-ldap,community,"",qwen3.8:27b
+github.com,ruby-oauth,community,"",qwen3.8:27b
+github.com,ruby-prof,community,"",qwen3.8:27b
+github.com,rubychan,community,"",qwen3.8:27b
+github.com,rubycrypto,community,"",qwen3.8:27b
+github.com,rubyjs,community,"",qwen3.8:27b
+github.com,rubymoney,community,"",qwen3.8:27b
+github.com,rubysec,community,"",qwen3.8:27b
+github.com,rubysherpas,community,"",qwen3.8:27b
+github.com,rubyworks,community,"",qwen3.8:27b
+github.com,rubyzip,community,"",qwen3.8:27b
+github.com,rusqlite,community,"",qwen3.8:27b
+github.com,rust-bakery,community,"",qwen3.8:27b
+github.com,rust-bitcoin,community,"",qwen3.8:27b
+github.com,rust-cli,foundation,Rust Foundation,qwen3.8:27b
+github.com,rust-embedded-community,community,"",qwen3.8:27b
+github.com,rust-fuzz,community,"",qwen3.8:27b
+github.com,rust-itertools,community,"",qwen3.8:27b
+github.com,rust-lang,foundation,Rust Foundation,qwen3.8:27b
+github.com,rust-lang-deprecated,foundation,Rust,qwen3.8:27b
+github.com,rust-lang-nursery,foundation,Rust Foundation,qwen3.8:27b
+github.com,rust-native-tls,community,"",qwen3.8:27b
+github.com,rust-num,community,"",manual
+github.com,rust-openssl,community,"",qwen3.8:27b
+github.com,rust-phf,community,"",qwen3.8:27b
+github.com,rust-pretty-assertions,community,"",qwen3.8:27b
+github.com,rust-random,community,"",manual
+github.com,rust-threadpool,community,"",qwen3.8:27b
+github.com,rust-util-collections,unknown,"",qwen3.8:27b
+github.com,rust-windowing,community,"",qwen3.8:27b
+github.com,rustcrypto,community,"",qwen3.8:27b
+github.com,rusticata,community,"",qwen3.8:27b
+github.com,rusticstuff,community,"",qwen3.8:27b
+github.com,rustls,community,"",qwen3.8:27b
+github.com,rustsec,foundation,Rust Foundation,qwen3.8:27b
+github.com,rustwasm,community,"",qwen3.8:27b
+github.com,rvm,community,"",qwen3.8:27b
+github.com,rwf2,foundation,Rocket Web Framework Foundation,qwen3.8:27b
+github.com,safetensors,community,"",qwen3.8:27b
+github.com,salemove,corp,Glia,qwen3.8:27b
+github.com,salesforce,corp,Salesforce,qwen3.8:27b
+github.com,saml-toolkits,small_company,IAM Digital Services SL,qwen3.8:27b
+github.com,sarugaku,community,"",qwen3.8:27b
+github.com,sass,community,"",qwen3.8:27b
+github.com,savonrb,community,"",qwen3.8:27b
+github.com,scala,institution,École polytechnique fédérale de Lausanne,qwen3.8:27b
+github.com,scalatest,community,"",qwen3.8:27b
+github.com,scikit-image,community,"",qwen3.8:27b
+github.com,scikit-learn,community,"",qwen3.8:27b
+github.com,sciml,community,"",qwen3.8:27b
+github.com,scipy,foundation,NumFOCUS,qwen3.8:27b
+github.com,scitools,community,"",qwen3.8:27b
+github.com,scotty-web,community,"",qwen3.8:27b
+github.com,scrive,unknown,"",qwen3.8:27b
+github.com,sdwebimage,community,"",qwen3.8:27b
+github.com,seattlerb,community,"",qwen3.8:27b
+github.com,seccomp,community,"",qwen3.8:27b
+github.com,seereason,community,"",qwen3.8:27b
+github.com,segmentio,corp,Segment,qwen3.8:27b
+github.com,seleniumhq,community,"",qwen3.8:27b
+github.com,senchalabs,corp,Sencha,qwen3.8:27b
+github.com,sendgrid,corp,Twilio,qwen3.8:27b
+github.com,sensiolabs,corp,SensioLabs,qwen3.8:27b
+github.com,serde-rs,community,"",qwen3.8:27b
+github.com,seredis,community,"",qwen3.8:27b
+github.com,serilog,community,"",qwen3.8:27b
+github.com,servo,foundation,Linux Foundation,qwen3.8:27b
+github.com,setasign,corp,Setasign GmbH & Co. KG,qwen3.8:27b
+github.com,shapely,community,"",qwen3.8:27b
+github.com,sheetjs,small_company,SheetJS,qwen3.8:27b
+github.com,shelljs,community,"",qwen3.8:27b
+github.com,shopify,corp,Shopify,qwen3.8:27b
+github.com,shopspring,corp,Spring Engineering,qwen3.8:27b
+github.com,shurcool,community,"",qwen3.8:27b
+github.com,shurcool-deprecated,community,"",qwen3.8:27b
+github.com,sidekiq,small_company,Sidekiq LLC,qwen3.8:27b
+github.com,sidekiq-cron,community,"",qwen3.8:27b
+github.com,silexphp,foundation,Symfony,qwen3.8:27b
+github.com,silkapp,small_company,Silk,qwen3.8:27b
+github.com,silnrsi,institution,SIL International,qwen3.8:27b
+github.com,simplecov-ruby,community,"",qwen3.8:27b
+github.com,simplejson,community,"",qwen3.8:27b
+github.com,sinatra,community,"",qwen3.8:27b
+github.com,sinonjs,community,"",qwen3.8:27b
+github.com,sisl,institution,Stanford University,qwen3.8:27b
+github.com,siteline,community,"",qwen3.8:27b
+github.com,sitemesh,community,"",qwen3.8:27b
+github.com,skyscreamer,community,"",qwen3.8:27b
+github.com,slack-notifier,community,"",qwen3.8:27b
+github.com,slack-ruby,community,"",qwen3.8:27b
+github.com,slackapi,corp,Slack,qwen3.8:27b
+github.com,slevomat,community,"",qwen3.8:27b
+github.com,slim-template,community,"",qwen3.8:27b
+github.com,slimgroup,institution,Georgia Institute of Technology,qwen3.8:27b
+github.com,slimphp,community,"",qwen3.8:27b
+github.com,slog-rs,community,"",qwen3.8:27b
+github.com,smallvec,community,"",qwen3.8:27b
+github.com,smarty,small_company,Smarty,qwen3.8:27b
+github.com,smartystreets,corp,Smarty,qwen3.8:27b
+github.com,smithy-lang,corp,Amazon Web Services,qwen3.8:27b
+github.com,smol-rs,community,"",qwen3.8:27b
+github.com,snapframework,community,"",qwen3.8:27b
+github.com,snapkit,community,"",qwen3.8:27b
+github.com,snapview,small_company,Snapview GmbH,qwen3.8:27b
+github.com,snowballstem,community,"",qwen3.8:27b
+github.com,snowflakedb,corp,Snowflake,qwen3.8:27b
+github.com,sobelow,community,"",qwen3.8:27b
+github.com,socketio,corp,Automattic,qwen3.8:27b
+github.com,socketry,community,"",qwen3.8:27b
+github.com,sockjs,community,"",qwen3.8:27b
+github.com,sony,corp,Sony Group Corporation,qwen3.8:27b
+github.com,soostone,small_company,Soostone Inc,qwen3.8:27b
+github.com,sorbet,corp,Stripe,qwen3.8:27b
+github.com,sourcegraph,corp,Sourcegraph,qwen3.8:27b
+github.com,sourcelevel,small_company,SourceLevel,qwen3.8:27b
+github.com,spandex-project,community,"",qwen3.8:27b
+github.com,sparkle-project,community,"",qwen3.8:27b
+github.com,sparklemotion,community,"",qwen3.8:27b
+github.com,spartnernl,small_company,Spartner,qwen3.8:27b
+github.com,spatie,small_company,Spatie,qwen3.8:27b
+github.com,spdy-http2,community,"",qwen3.8:27b
+github.com,spec-first,corp,Zalando,qwen3.8:27b
+github.com,sphinx-doc,community,"",qwen3.8:27b
+github.com,spockframework,community,"",qwen3.8:27b
+github.com,spring-attic,corp,VMware,qwen3.8:27b
+github.com,spring-cloud,corp,VMware,qwen3.8:27b
+github.com,spring-projects,corp,VMware,qwen3.8:27b
+github.com,springdoc,community,"",qwen3.8:27b
+github.com,springfox,corp,Spring,qwen3.8:27b
+github.com,spyder-ide,community,"",qwen3.8:27b
+github.com,sqlalchemy,community,"",qwen3.8:27b
+github.com,square,corp,"Block, Inc.",qwen3.8:27b
+github.com,stackexchange,corp,Stack Exchange Inc.,qwen3.8:27b
+github.com,stackphp,community,"",qwen3.8:27b
+github.com,stacktracejs,community,"",qwen3.8:27b
+github.com,stainless-steel,unknown,"",qwen3.8:27b
+github.com,state-machines,community,"",qwen3.8:27b
+github.com,statsmodels,foundation,NumFOCUS,qwen3.8:27b
+github.com,stella-maris-solutions,small_company,Stella Maris Solutions,qwen3.8:27b
+github.com,storybookjs,corp,Storybook,qwen3.8:27b
+github.com,strawlab,community,"",qwen3.8:27b
+github.com,stream-utils,community,"",qwen3.8:27b
+github.com,stretchr,corp,"Stretchr, Inc.",qwen3.8:27b
+github.com,stripe,corp,Stripe,qwen3.8:27b
+github.com,styled-components,community,"",qwen3.8:27b
+github.com,sumoheavy,unknown,"",qwen3.8:27b
+github.com,survivejs,community,"",qwen3.8:27b
+github.com,sval-rs,unknown,"",qwen3.8:27b
+github.com,svg,community,"",qwen3.8:27b
+github.com,svprogresshud,community,"",qwen3.8:27b
+github.com,swagger-api,corp,SmartBear Software,qwen3.8:27b
+github.com,swc-project,small_company,Swc,qwen3.8:27b
+github.com,swift-server,community,"",qwen3.8:27b
+github.com,swiftmailer,community,"",qwen3.8:27b
+github.com,swiftyjson,community,"",qwen3.8:27b
+github.com,symfony,corp,SensioLabs,qwen3.8:27b
+github.com,symfony-cmf,community,"",qwen3.8:27b
+github.com,sympy,community,"",qwen3.8:27b
+github.com,syntax-tree,community,"",qwen3.8:27b
+github.com,sysgears,unknown,"",qwen3.8:27b
+github.com,tailwindlabs,small_company,Tailwind Labs,qwen3.8:27b
+github.com,tapjs,community,"",qwen3.8:27b
+github.com,tcltk,community,"",qwen3.8:27b
+github.com,teambition,corp,Teambition,qwen3.8:27b
+github.com,teamcapybara,community,"",qwen3.8:27b
+github.com,tecnickcom,small_company,Tecnick.com LTD,qwen3.8:27b
+github.com,tekartik,community,"",qwen3.8:27b
+github.com,tensorflow,corp,Google,qwen3.8:27b
+github.com,termcolor,community,"",qwen3.8:27b
+github.com,terser,community,"",qwen3.8:27b
+github.com,test-prof,community,"",qwen3.8:27b
+github.com,test-unit,community,"",qwen3.8:27b
+github.com,testcontainers,corp,Testcontainers,qwen3.8:27b
+github.com,testing-cabal,community,"",qwen3.8:27b
+github.com,testing-library,community,"",qwen3.8:27b
+github.com,testng-team,community,"",qwen3.8:27b
+github.com,textualize,small_company,Textualize,qwen3.8:27b
+github.com,thecodingmachine,small_company,TheCodingMachine,qwen3.8:27b
+github.com,thekompanee,community,"",qwen3.8:27b
+github.com,then,community,"",qwen3.8:27b
+github.com,thenables,community,"",qwen3.8:27b
+github.com,thephpleague,community,"",qwen3.8:27b
+github.com,thoughtbot,corp,"Thoughtbot, Inc.",qwen3.8:27b
+github.com,thymeleaf,community,"",qwen3.8:27b
+github.com,tidyverse,small_company,Posit PBC,qwen3.8:27b
+github.com,tikv,corp,PingCAP,qwen3.8:27b
+github.com,tildeio,small_company,Tilde,qwen3.8:27b
+github.com,time-rs,community,"",qwen3.8:27b
+github.com,tinylibs,community,"",qwen3.8:27b
+github.com,tng,corp,TNG Technology Consulting GmbH,qwen3.8:27b
+github.com,toblerity,community,"",qwen3.8:27b
+github.com,tokio-rs,community,"",qwen3.8:27b
+github.com,toml-rs,community,"",qwen3.8:27b
+github.com,tornadoweb,community,"",qwen3.8:27b
+github.com,tower-rs,community,"",qwen3.8:27b
+github.com,tox-dev,community,"",qwen3.8:27b
+github.com,tqdm,community,"",qwen3.8:27b
+github.com,trailblazer,community,"",qwen3.8:27b
+github.com,transact-rs,community,"",qwen3.8:27b
+github.com,travis-ci,corp,Travis CI,qwen3.8:27b
+github.com,trifectatechfoundation,foundation,Trifecta Tech Foundation,qwen3.8:27b
+github.com,tritondatacenter,corp,Triton Data Center,qwen3.8:27b
+github.com,true,small_company,TrueFullstaq,qwen3.8:27b
+github.com,tsconfig,community,"",qwen3.8:27b
+github.com,tsurucapital,unknown,"",qwen3.8:27b
+github.com,tukaani-project,community,"",qwen3.8:27b
+github.com,turbolinks,community,"",qwen3.8:27b
+github.com,twbs,community,"",qwen3.8:27b
+github.com,twigphp,corp,Symfony,qwen3.8:27b
+github.com,twilio,corp,Twilio,qwen3.8:27b
+github.com,twitter4j,community,"",qwen3.8:27b
+github.com,typeclasses,community,"",qwen3.8:27b
+github.com,typescript-eslint,community,"",qwen3.8:27b
+github.com,typestrong,community,"",qwen3.8:27b
+github.com,typhoeus,community,"",qwen3.8:27b
+github.com,typo3,foundation,TYPO3 Association,qwen3.8:27b
+github.com,tzinfo,community,"",qwen3.8:27b
+github.com,uber-go,corp,Uber,qwen3.8:27b
+github.com,uken,small_company,Uken Games,qwen3.8:27b
+github.com,ultrajson,community,"",qwen3.8:27b
+github.com,un-ts,community,"",qwen3.8:27b
+github.com,undertow-io,corp,Red Hat,qwen3.8:27b
+github.com,ungap,community,"",qwen3.8:27b
+github.com,unicode-org,foundation,The Unicode Consortium,qwen3.8:27b
+github.com,unicode-rs,community,"",qwen3.8:27b
+github.com,unidata,institution,Unidata,qwen3.8:27b
+github.com,unifiedjs,community,"",qwen3.8:27b
+github.com,unjs,community,"",qwen3.8:27b
+github.com,unjs-archive,community,"",qwen3.8:27b
+github.com,unshiftio,community,"",qwen3.8:27b
+github.com,upserve,corp,Upserve,qwen3.8:27b
+github.com,uqfoundation,foundation,The UQ Foundation,qwen3.8:27b
+github.com,urfave,community,"",qwen3.8:27b
+github.com,urllib3,community,"",qwen3.8:27b
+github.com,uuid-rs,community,"",qwen3.8:27b
+github.com,uuidjs,community,"",qwen3.8:27b
+github.com,uxlfoundation,foundation,Unified Acceleration (UXL) Foundation,qwen3.8:27b
+github.com,validatorjs,community,"",qwen3.8:27b
+github.com,vapor,small_company,Vapor,qwen3.8:27b
+github.com,varvet,small_company,Varvet,qwen3.8:27b
+github.com,vcr,community,"",qwen3.8:27b
+github.com,vega,community,"",qwen3.8:27b
+github.com,vercel,corp,Vercel Inc.,qwen3.8:27b
+github.com,vert-x3,foundation,Eclipse,qwen3.8:27b
+github.com,vfile,community,"",qwen3.8:27b
+github.com,vimeo,corp,Vimeo,qwen3.8:27b
+github.com,visionmedia,community,"",qwen3.8:27b
+github.com,vitejs,community,"",qwen3.8:27b
+github.com,vitest-dev,community,"",qwen3.8:27b
+github.com,vividcortex,corp,SolarWinds,qwen3.8:27b
+github.com,voxpupuli,community,"",qwen3.8:27b
+github.com,vuejs,community,"",qwen3.8:27b
+github.com,wardencommunity,community,"",qwen3.8:27b
+github.com,wasm-bindgen,community,"",manual
+github.com,webjars,community,"",qwen3.8:27b
+github.com,webmozarts,small_company,Webmozarts GmbH,qwen3.8:27b
+github.com,webonyx,community,"",qwen3.8:27b
+github.com,webpack,foundation,OpenJS Foundation,qwen3.8:27b
+github.com,webpack-contrib,community,"",qwen3.8:27b
+github.com,websocket-client,community,"",qwen3.8:27b
+github.com,websockets,community,"",qwen3.8:27b
+github.com,well-typed,small_company,Well-Typed LLP,qwen3.8:27b
+github.com,winnow-rs,community,"",qwen3.8:27b
+github.com,winrb,community,"",qwen3.8:27b
+github.com,winstonjs,community,"",qwen3.8:27b
+github.com,wiremock,community,"",qwen3.8:27b
+github.com,x-stream,corp,ThoughtWorks,qwen3.8:27b
+github.com,xanzy,community,"",qwen3.8:27b
+github.com,xcpretty,community,"",qwen3.8:27b
+github.com,xdg-go,community,"",qwen3.8:27b
+github.com,xdg-rs,community,"",qwen3.8:27b
+github.com,xiph,foundation,Xiph.org,qwen3.8:27b
+github.com,xmldom,community,"",qwen3.8:27b
+github.com,xmonad,community,"",qwen3.8:27b
+github.com,xordataexchange,unknown,"",qwen3.8:27b
+github.com,xunit,community,"",qwen3.8:27b
+github.com,yahoo,corp,Yahoo,qwen3.8:27b
+github.com,yaml,community,"",qwen3.8:27b
+github.com,yargs,community,"",qwen3.8:27b
+github.com,yarnpkg,corp,Meta Platforms,qwen3.8:27b
+github.com,yesodweb,community,"",qwen3.8:27b
+github.com,yuzujs,corp,Barnes & Noble Education,qwen3.8:27b
+github.com,zalando,corp,Zalando SE,qwen3.8:27b
+github.com,zarr-developers,community,"",qwen3.8:27b
+github.com,zendesk,corp,Zendesk,qwen3.8:27b
+github.com,zendframework,corp,Laminas,qwen3.8:27b
+github.com,zeromq,community,"",qwen3.8:27b
+github.com,zip-rs,community,"",qwen3.8:27b
+github.com,zkcrypto,community,"",qwen3.8:27b
+github.com,zombocom,unknown,"",qwen3.8:27b
+github.com,zopefoundation,foundation,Zope Foundation,qwen3.8:27b
+github.com,zxing,corp,Google,qwen3.8:27b
+gitlab.com,gitlab-org,corp,GitLab Inc.,qwen3.8:27b
+gitlab.com,graphviz,community,"",qwen3.8:27b
+gitlab.freedesktop.org,cairo,community,"",qwen3.8:27b
+gitlab.freedesktop.org,dbus,foundation,Free Software Foundation,qwen3.8:27b
+gitlab.freedesktop.org,xorg,community,"",qwen3.8:27b
+gitlab.gnome.org,gnome,foundation,GNOME,qwen3.8:27b
+gitlab.haskell.org,ghc,foundation,Haskell,qwen3.8:27b
+gitlab.kitware.com,cmake,corp,Kitware,qwen3.8:27b
+gitlab.ow2.org,asm,foundation,OW2,qwen3.8:27b
+gitlab.redox-os.org,redox-os,community,"",qwen3.8:27b

@@ -1,0 +1,6 @@
+/cache/
+/log/
+/lists/
+/output/
+/data/nebraska.db-*
+/.ruby-lsp/
