@@ -1,6 +1,6 @@
 # nebraska
 
-[Weekend at Bernie's](https://nesbitt.io/2026/05/08/weekend-at-bernies.html) listed widely used packages whose last maintainer had stopped working on them. nebraska, named after the maintainer in [xkcd 2347](https://xkcd.com/2347/), uses the same data to select packages from the `critical=true` set on [packages.ecosyste.ms](https://packages.ecosyste.ms) whose maintainers shipped security fixes and backports and released regularly during 2026, usually with one or two maintainers and little funding. The collectors write to one SQLite database, `data/nebraska.db`, and SQL views do the selection afterwards, so a different selection is a new query.
+[Weekend at Bernie's](https://nesbitt.io/2026/05/08/weekend-at-bernies.html) listed widely used packages whose last maintainer had stopped working on them. nebraska, named after the maintainer in [xkcd 2347](https://xkcd.com/2347/), uses the same data to select packages from the `critical=true` set on [packages.ecosyste.ms](https://packages.ecosyste.ms) whose maintainers shipped security fixes and backports and released regularly during 2026, usually with one or two maintainers. Each row reports the funding that is publicly visible for the owner: funding links, a GitHub Sponsors listing with its sponsor count, and an Open Collective page with its total received. The collectors write to one SQLite database, `data/nebraska.db`, and SQL views do the selection afterwards, so a different selection is a new query.
 
 ## Setup
 
